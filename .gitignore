@@ -1,0 +1,16 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+/Play Store/
+/app/release/
+/my-release-key
+*.jks
+*.keystore
+*.aab
+*.apk
+/.env
+/.env.*
+**/*.p12
+**/*.pfx

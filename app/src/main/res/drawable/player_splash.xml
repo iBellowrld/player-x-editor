@@ -1,0 +1,26 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="288dp" android:height="288dp"
+            android:viewportWidth="288" android:viewportHeight="288">
+            <group android:name="badge" android:pivotX="144" android:pivotY="144">
+                <path android:fillColor="#C7F75A"
+                    android:pathData="M112,80 H176 Q208,80 208,112 V176 Q208,208 176,208 H112 Q80,208 80,176 V112 Q80,80 112,80 Z"/>
+                <path android:fillColor="#151913"
+                    android:pathData="M128,115 L174,144 L128,173 Z"/>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="badge">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.80"
+                    android:valueTo="1" android:valueType="floatType" android:duration="340"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.80"
+                    android:valueTo="1" android:valueType="floatType" android:duration="340"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>
